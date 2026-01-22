@@ -1,0 +1,12 @@
+.custom-navbar {
+  background-color: #075e54;
+}
+
+.active-link {
+  background-color: #128c7e;
+  border-radius: 5px;
+}
+
+.nav-link:hover {
+  color: #dcf8c6 !important;
+}

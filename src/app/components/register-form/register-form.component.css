@@ -1,13 +1,47 @@
 .card {
-    border: none;
-    border-radius: 12px;
+  background-color: #ece5dd;
+}
+
+.custom-title {
+  color: #075e54;
+  font-weight: bold;
+}
+
+.btn-custom-submit {
+  background-color: #128c7e;
+  color: #ffffff;
+  border: 1px solid #128c7e;
+  transition: background-color 0.3s ease;
+}
+
+.btn-custom-submit:hover {
+  background-color: #075e54;
+  color: #ffffff;
+}
+
+.btn-custom-submit:disabled {
+  background-color: #dcf8c6;
+  color: #128c7e;
+}
+
+.alert-custom-success {
+  background-color: #dcf8c6;
+  color: #075e54;
+  border: 1px solid #25d366;
+}
+
+.custom-link {
+  color: #128c7e;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.custom-link:hover {
+  color: #075e54;
+  text-decoration: underline;
 }
 
 .form-control:focus {
-    box-shadow: 0 0 0 0.25 margin rgba(13, 110, 253, 0.15);
-}
-
-.btn-primary {
-    border-radius: 8px;
-    font-weight: 500;
+  border-color: #25d366;
+  box-shadow: 0 0 0 0.25rem rgba(37, 211, 102, 0.25);
 }
